@@ -20,7 +20,7 @@ Now, if you re-source your terminal using:
 source ~/.bashrc
 ```
 
-You will be able to execute:
+you will be able to execute:
 ``` bash
 get_zephyr
 ```
