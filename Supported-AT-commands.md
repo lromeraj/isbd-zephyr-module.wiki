@@ -1,4 +1,4 @@
-# AT commands status tables
+# AT command status tables
 The tables shown below represent the current status of the library based on the different AT commands available in the Iridium SBD service:
 
 | Status | Icon | Preview | Description |
