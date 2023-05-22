@@ -8,7 +8,7 @@ This module has been split into multiple tiny libraries in order to decouple log
 - **Iridium**: this refers to the Iridium module, which consists in a set of different libraries:
   - **ISBD** (Iridium Short Burst Data): this module implements an abstraction layer in order to send and receive Iridium SBD messages.
   - **IVC** (Iridium Voice Calling): Iridium voice calling is not supported yet, but it has been included in the diagram to show how the library has been structured to allow a future implementation.
-  - **ISU** (Iridium Subscriber Unit): this module is used to implement all the necessary AT commands specified in the official [Iridium ISU AT Command Reference](https://www.beamcommunications.com/document/328-iridium-isu-at-command-reference-v5).
+  - **ISU** (Iridium Subscriber Unit): this module is used to implement all the necessary AT commands specified in the official [Iridium ISU AT Command Reference](https://github.com/lromeraj/isbd-zephyr-module/files/11536586/Iridium.ISU.AT.Command.Reference.v5.pdf).
   - **DTE** (Data Terminal Equipment): Used as a middleware between **AT-UART** and **ISU**.
 - **AT-UART**: this layer implements a little set of utils in order to abstract the AT command layer interface, this layer is totally agnostic and tries to be as faithful as possible to the [AT Hayes standard](https://github.com/lromeraj/isbd-zephyr-module/files/11536567/AT.Hayes.command.set.pdf).
 - **Z-UART**: this layer is in charge of managing a low level _UART_ communication using driver specific implementations. Zephyr supports [multiple APIs for UART](https://docs.zephyrproject.org/latest/hardware/peripherals/uart.html): *polling*, *interrupt* and *asynchronous (DMA)*, but this library **only supports polling and interrupt driven APIs**.
