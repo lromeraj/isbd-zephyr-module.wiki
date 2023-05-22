@@ -1,4 +1,4 @@
-Before starting the building the different samples, you need to have installed the [Zephyr framework](https://docs.zephyrproject.org/latest/index.html) in your operating system, checkout the installation instructions in the [official documentation](https://docs.zephyrproject.org/latest/develop/getting_started/index.html).  
+Before starting building the different samples, you need to have installed the [Zephyr framework](https://docs.zephyrproject.org/latest/index.html) in your operating system, checkout the installation instructions in the [official documentation](https://docs.zephyrproject.org/latest/develop/getting_started/index.html).  
 
 If you were able to install everything successfully or you just have it already installed, I recommend you to make a few extra steps to improve your experience while using the Zephyr framework.  
 
