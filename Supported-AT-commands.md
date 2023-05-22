@@ -32,6 +32,9 @@ This commands are part of the AT Hayes command set and are availbale in the majo
 | *R | Radio Activity | :clock1: Planned |  |
 
 ## Proprietary AT extended commands
+
+The following commands are Iridium specific and all of them are implemented in the `ISU` library.
+
 | AT | Command | Status | Observations |
 | -- | -- | -- | -- |
 | +CCLK | Real Time Clock | :heavy_check_mark: Tested |  |
