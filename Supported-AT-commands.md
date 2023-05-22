@@ -1,5 +1,5 @@
-# AT command status tables
-The following tables show the current status of the library based on the different AT commands available in the Iridium 9602 SBD Transceiver:
+# AT commands statu tables
+The tables shown below represent the current status of the library based on the different AT commands available in the Iridium SBD service:
 
 | Status | Icon | Preview | Description |
 |--|--|----|----|
