@@ -2,7 +2,7 @@ Before starting building the different samples, you need to have installed the [
 
 If you were able to install everything successfully or you just have it already installed, I recommend you to make a few extra steps to improve your experience while using the Zephyr framework.  
 
-Zephyr can be used in multiple ways, but from my point of view the best approach is to have each project totally independent from the others, that means, instead of creating a project inside the root directory of the Zephyr project (like `~/zephyrproject/myapp`) it's usually a better practice to decouple you project source from the framework itself, so it would be easier to migrate and will force you to apply better practices during development.  
+Zephyr can be used in multiple ways, but from my point of view the best approach is to have each project totally independent from the others, that means, instead of creating a project inside the root directory of the Zephyr project (like `~/zephyrproject/myapp`) it's usually a better practice to decouple your project source from the framework itself, so it would be easier to migrate and will force you to apply better practices during development.  
 
 If you want to keep your project outside the framework folder, you should make sure that the `ZEPHYR_BASE` environment variable is properly set.  
 
