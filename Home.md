@@ -6,7 +6,7 @@
 
 Welcome to the **Iridium SBD module wiki**, here you can see information related to the project itself, things like: [how to build the samples](Building-the-samples), how to [build and run the tests](Testing), recommendations while using the library, the structure of the project and it's dependencies.
 
-> **NOTE**: this wiki will be changed almost every day so some parts of it could be uncompleted or simply not available. 
+> **NOTE**: this wiki will be changed very frequently, so some parts of it can be uncompleted or simply not available. 
 
 # Index
 
