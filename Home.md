@@ -10,6 +10,8 @@ Welcome to the **Iridium SBD module wiki**, here you can see information related
 
 # Index
 
+> **NOTE**: use the right side bar to navigate more easily, it's an exact copy of this index.
+
 #### [Home](Home)
 
 1. [Getting started](Getting-started)  
