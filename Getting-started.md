@@ -24,4 +24,4 @@ you will be able to execute:
 ``` bash
 get_zephyr
 ```
-Now, you should have accesible from your terminal all the tools provided by Zephyr.
+Now, you should have accessible from your terminal all the tools provided by Zephyr.
