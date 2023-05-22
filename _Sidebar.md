@@ -1,4 +1,5 @@
 #### [Home](Home)
 1. [Getting started](Getting-started)  
 2. [Building the samples](Building-the-samples)  
-3. [Testing](Testing)  
+3. [Including this module as a dependency](Including-this-module-as-a-dependency)  
+4. [Testing](Testing)  
