@@ -13,7 +13,9 @@ Welcome to the **Iridium SBD module wiki**, here you can see information related
 > **NOTE**: use the right side bar to navigate more easily, it's an exact copy of this index.
 
 #### [Home](Home)
-
 1. [Getting started](Getting-started)  
-2. [Building the samples](Building-the-samples)  
-3. [Testing](Testing)
+2. [Building the samples](Building-the-samples)
+3. [Supported AT commands](Supported-AT-commands)
+4. [Architecture](Architecture)  
+5. [Including this module as a dependency](Including-this-module-as-a-dependency)  
+6. [Testing](Testing)
