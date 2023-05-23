@@ -13,7 +13,7 @@ manifest:
 
 
 ## Using your own manifest
-If you prefer to create a wholenew workspace for your application, you must include the following inside the manifest of your `west.yml`:
+If you prefer to create a whole new workspace for your application, you must include the following inside the manifest of your `west.yml`:
 
 ``` yml
 
