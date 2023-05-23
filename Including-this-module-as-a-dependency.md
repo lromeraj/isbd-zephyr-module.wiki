@@ -8,6 +8,7 @@ manifest:
   projects:
     - name: isbd
       url: https://github.com/lromeraj/isbd-zephyr-module
+      path: modules/lib/isbd
       revision: main
 ```
 
@@ -31,6 +32,7 @@ manifest:
 
     - name: isbd
       url: https://github.com/lromeraj/isbd-zephyr-module
+      path: modules/lib/isbd
       revision: main
 
   self:
