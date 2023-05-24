@@ -5,7 +5,7 @@ This module has been split into multiple tiny libraries in order to decouple log
 </div>
 
 - **APP**: refers to the user app logic.
-- **Iridium**: this refers to the Iridium module, which consists in a set of different libraries:
+- **Iridium**: this refers to the Iridium library, which consists in a set of different modules:
   - **ISBD** (Iridium Short Burst Data): this module implements an abstraction layer in order to send and receive Iridium SBD messages.
   - **IVC** (Iridium Voice Calling): Iridium voice calling is not supported yet, but it has been included in the diagram to show how the library has been structured to allow a future implementation.
   - **ISU** (Iridium Subscriber Unit): this module is used to implement all the necessary AT commands specified in the official [Iridium ISU AT Command Reference](https://github.com/lromeraj/isbd-zephyr-module/files/11536586/Iridium.ISU.AT.Command.Reference.v5.pdf).
