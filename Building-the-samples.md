@@ -13,7 +13,7 @@ Choose the board that best fits your needs and try to build, I don't know exactl
 > ``` 
 > means that your board does not have a `DT_NODELABEL` named `uart1` or `960x`  in the device tree. So create a simple overlay in order to satisfy such label.
 
-> **NOTE**: this library ONLY **supports polling and interrupt modes** and has been tested using an _[NXP FRDM-K64F](https://docs.zephyrproject.org/latest/boards/arm/frdm_k64f/doc/index.html)_ baord with the _[RockBLOCK 9602 (MK2)](https://www.groundcontrol.com/us/product/rockblock-9602-mk2/)_ transceiver, see the [test section]() to see more information about this.
+> **NOTE**: this library ONLY **supports polling and interrupt modes** and has been tested using an _[NXP FRDM-K64F](https://docs.zephyrproject.org/latest/boards/arm/frdm_k64f/doc/index.html)_ baord with the _[RockBLOCK 9602 (MK2)](https://www.groundcontrol.com/us/product/rockblock-9602-mk2/)_ transceiver, see the [test section](Testing) to see more information about this.
 
 Now, if you want to flash the firmware to the board, just type:
 ``` bash
