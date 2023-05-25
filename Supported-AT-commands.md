@@ -33,7 +33,7 @@ This commands are part of the AT Hayes command set and are availbale in the majo
 
 ## Proprietary AT extended commands
 
-The following commands are Iridium specific and all of them are implemented in the `ISU` library.
+The following commands are Iridium specific and all of them are implemented in the `ISU` module.
 
 | AT | Command | Status | Observations |
 | -- | -- | -- | -- |
