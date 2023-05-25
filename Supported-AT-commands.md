@@ -51,7 +51,6 @@ The following commands are Iridium specific and all of them are implemented in t
 | +GMR | Revision | :clock1: Planned |  |
 | +GSN | Serial number | :x: |  |
 | +IPR | Fixed DTE rate | :x: | Baudrate is something that should not be changed in production, in some circumstances an adaptive baudrate could be implemented in order to avoid electrical noise (for example), but for now, this is not planned to be implemented |
-| +IPR | Fixed DTE rate | :x: |  |
 | +SBDWB | Write Binary Data to the ISU | :heavy_check_mark: Tested | |
 | +SBDRB | Read Binary Data from the ISU | :heavy_check_mark: Tested | |
 | +SBDWT | Write a Text Message to the Module | :heavy_check_mark: Tested | Pending improvements |
