@@ -40,7 +40,7 @@ The following commands are Iridium specific and all of them are implemented in t
 | +CCLK | Real Time Clock | :heavy_check_mark: Tested |  |
 | +CGMI | Manufacturer Identification | :clock1: Planned |  |
 | +CGMM | Model Identification | :clock1: Planned |  |
-| +CGMR | Revision | :pencil2: WIP | Implemented |
+| +CGMR | Revision | :heavy_check_mark: Tested |  |
 | +CGSN | Serial Number | :heavy_check_mark: Tested |  |
 | +CIER | Indicator Event Reporting | :heavy_check_mark: Tested |  | 
 | +CRIS | Ring Indication Status | :clock1: Planned |  |
