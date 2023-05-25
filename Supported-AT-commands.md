@@ -43,7 +43,7 @@ The following commands are Iridium specific and all of them are implemented in t
 | +CGMR | Revision | :heavy_check_mark: Tested |  |
 | +CGSN | Serial Number | :heavy_check_mark: Tested |  |
 | +CIER | Indicator Event Reporting | :heavy_check_mark: Tested |  | 
-| +CRIS | Ring Indication Status | :clock1: Planned |  |
+| +CRIS | Ring Indication Status | :heavy_check_mark: Tested |  |
 | +CSQ | Signal Quality | :heavy_check_mark: Tested |  |
 | +CULK | Unlock | :x: |  |
 | +GMI | Manufacturer identification | :x: |  |
