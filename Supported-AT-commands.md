@@ -10,7 +10,7 @@ The tables shown below represent the current status of the library based on the 
 
 ## Standard AT Hayes commands
 
-This commands are part of the AT Hayes command set and are availbale in the majority of modems. All of this commands are implemented by the `AT-UART` library.
+This commands are part of the AT Hayes command set and are availbale in the majority of modems. All of this commands are implemented by the `AT-UART` module.
 
 | AT | Command | Status | Observations |
 | -- | -- | --- | -- |
